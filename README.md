@@ -19,7 +19,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🎯 Objetivo</h3>
-      <p>Registrar minha evolução na unidade curricular de <b>Linguagem de Marcação (LIMA)</b>, reunindo desde os primeiros exercícios em Markdown e XML até a construção de interfaces web com <b>HTML5 e CSS3</b>.</p>
+      <p>Registrar minha evolução na unidade curricular de <b>Linguagem de Marcação (LIMA)</b>, reunindo desde os primeiros exercícios em Markdown e XML até a construção e estilização completa de interfaces web com <b>HTML5 e CSS3</b>.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎓 Contexto Acadêmico</h3>
@@ -29,11 +29,11 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🧪 Laboratórios em Aula</h3>
-      <p>Pastas como <code>Manipulação de fieldset</code> e <code>manipulaçãoDeSeletor</code> contêm estritamente os exercícios guiados passados em sala de aula para domínio técnico de cada tag e propriedade.</p>
+      <p>Pastas como <code>Manipulação de fieldset</code> e <code>manipulaçãoDeSeletor</code> contêm estritamente os exercícios guiados passados em sala de aula para domínio técnico de cada tag, seletor e propriedade.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 Projeto Consolidado</h3>
-      <p>Todo o conhecimento adquirido foi reunido na criação da landing page <b>PixelGear eSports Store</b> (v1 e v2 aprimorada com IA) e no projeto final <b>ApexGear Sports Store</b>.</p>
+      <h3>🚀 Projetos Consolidados</h3>
+      <p>Todo o conhecimento adquirido foi aplicado na construção da landing page <b>PixelGear eSports Store</b> (v1 e v2) e na estilização completa da página institucional <b>Arena Pro Sports</b>.</p>
     </td>
   </tr>
 </table>
@@ -54,13 +54,23 @@
 | **08** | `pixelGearESportsStore` | `index (1)_2.html`, `index (2)_2.html` | **Landing Page (v1):** vitrine gamer com listas, imagens e tabela de preços (`<table>`). | ✅ Concluído |
 | **09** | `pixelGearESportsStore-2` | `index_2.html`, `index (2).html`, `index (3).html` | **Landing Page (v2):** versão unificada e aprimorada com **IA** (catálogo + tabela + orçamento). | ✅ Concluído |
 | **10** | `manipulaçãoDeSeletor` | `CSSInLine.html`, `CSSInterno.html`, `CSSExterno.html` | **Aula prática:** comparativo entre CSS Inline, Interno e Externo e uso de seletores. | ✅ Concluído |
-| **11** | `lojaArtigosEsportivos` | `index.html`, `style.css` | **Projeto Final (ApexGear Sports Store):** layout completo com HTML5 semântico e CSS3. | ✅ Concluído |
+| **11** | `S5_AT1_R5_LIMA` | `index.html`, `assets/css/estilo.css` | **Estilização de Páginas (Arena Pro Sports):** folha de estilo externa completa, paleta azul/preto, seletores (`#id`, `.classe`, `tag`), efeitos `:hover`, código comentado e responsividade básica. | ✅ Concluído |
+
+<br>
+
+## 🎨 Destaque: Estilização Externa — Arena Pro Sports (`S5_AT1_R5_LIMA`)
+
+Atividade prática focada na criação da identidade visual da marca fictícia **Arena Pro Sports** por meio de CSS externo organizado (`assets/css/estilo.css`), aplicando:
+
+* **Identidade Visual & Contraste:** Paleta baseada em tons variados de azul e preto para transmitir leveza, natureza e confiança, com tipografia legível e espaçamento equilibrado entre seções.
+* **Seletores & Interatividade:** Uso estruturado de seletores por **Tag**, **Classe (`.`)** e **ID (`#`)**, além de estados interativos (`:hover`) nos links de navegação.
+* **Organização & Responsividade:** Código devidamente indentado e comentado explicando as escolhas de estilo, com estrutura de diretórios padronizada (`assets/`) e adaptação básica para diferentes resoluções.
 
 <br>
 
 ## 🎮 Destaque: Landing Page PixelGear eSports Store
 
-A evolução central da disciplina foi consolidada na landing page **PixelGear eSports Store**, aplicando na prática os elementos estudados em sala:
+Projeto estrutural consolidando os recursos fundamentais de marcação HTML5 trabalhados na disciplina:
 
 * **Catálogo de Produtos:** Listas ordenadas (`<ol>`) e não ordenadas (`<ul>`) combinadas com imagens (`<img>`) para exibição de periféricos e hardware.
 * **Tabela de Preços:** Estruturação de dados com `<table>`, `<thead>`, `<tbody>`, `<tr>`, `<th>` e `<td>` contendo valores, dimensões e estoque.
